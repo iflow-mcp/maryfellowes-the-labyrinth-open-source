@@ -306,5 +306,10 @@ def krita_list_brushes(filter: str = "", limit: int = 20) -> str:
     return f"Available brushes ({len(brushes)}):\n" + "\n".join(f"  - {b}" for b in brushes)
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server."""
     mcp.run()
+
+
+if __name__ == "__main__":
+    main()
